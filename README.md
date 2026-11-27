@@ -81,6 +81,15 @@ ax[0, 0].imshow(rgb_image, extent=extent)
 ## Más Información
 Para más detalles sobre el análisis y los resultados, por favor consulta los scripts y archivos de salida en los directorios correspondientes.
 
+## Datos y créditos
+Las bandas incluidas (carpeta `Imagenes_Landsat/` y archivo ZIP) son un recorte de una escena Landsat 8 Collection 2 Level-2 (reflectancia y temperatura de superficie) del 18/08/2023, cortesía del U.S. Geological Survey. Los datos Landsat son de dominio público.
+
+- Earth Resources Observation and Science (EROS) Center. (2020). *Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2* [Data set]. U.S. Geological Survey. https://doi.org/10.5066/P9OGBGM6
+
+## Referencias
+- Rouse, J. W., Haas, R. H., Schell, J. A., & Deering, D. W. (1974). Monitoring vegetation systems in the Great Plains with ERTS. In *Third Earth Resources Technology Satellite-1 Symposium* (NASA SP-351, Vol. 1, pp. 309–317).
+- Xu, H. (2006). Modification of normalised difference water index (NDWI) to enhance open water features in remotely sensed imagery. *International Journal of Remote Sensing*, 27(14), 3025–3033. https://doi.org/10.1080/01431160600589179
+
 ## Autor
 Rodrigo José Chani
 
